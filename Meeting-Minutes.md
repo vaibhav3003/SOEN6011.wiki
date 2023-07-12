@@ -7,7 +7,7 @@
 **Location:** Google Meet
 ***
 
-## **Team Name:** Team Red
+## **Team Name:** Team Reds
 
 ### **Attendees:**
 + Vaibhav Sharma - 40197697
