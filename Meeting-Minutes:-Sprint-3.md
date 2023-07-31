@@ -6,18 +6,18 @@ Location: Google Meet
 Team Name: Team Reds
 
 Attendees:
-Vaibhav Sharma - 40197697
-Kalinga Swain - 40226333
-Munj Bhavesh Nayak - 40195590
-Maitry Gajiwala - 40234167
-Naoreen Chowdhury - 40217016
-Khushali Parmar – 40224984
+* Vaibhav Sharma - 40197697
+* Kalinga Swain - 40226333
+* Munj Bhavesh Nayak - 40195590
+* Maitry Gajiwala - 40234167
+* Naoreen Chowdhury - 40217016
+* Khushali Parmar – 40224984
 
 Agenda:
-• Sprint progress update
-• Individual task updates
-• Open issues or plan for the next Sprint
-• Any other business
+* Sprint progress update
+* Individual task updates
+* Open issues or plan for the next Sprint
+* Any other business
 
 Meeting Notes:
 
