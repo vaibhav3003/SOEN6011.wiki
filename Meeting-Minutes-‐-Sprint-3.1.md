@@ -72,7 +72,7 @@ Meeting Cadence and Next Meeting Date:
 The team agreed to continue with the same meeting cadence for the following Sprint.
 The next Scrum meeting was scheduled for July 26 at 5:00 pm.
 
-Note: The team's collaboration and dedication during Sprint 3 have been commendable. Let's maintain this momentum as we proceed with the remaining core features. Keep up the excellent work!
+**Note:** The team's collaboration and dedication during Sprint 3 have been commendable. Let's maintain this momentum as we proceed with the remaining core features. Keep up the excellent work!
 
 
 
