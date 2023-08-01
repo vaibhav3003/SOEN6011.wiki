@@ -1,4 +1,4 @@
-Scrum Meeting Minutes - Sprint 4
+Scrum Meeting Minutes - Sprint 3.1
 Date: July 25, 2023
 Time: 5:00 pm
 Duration: 2 hours
