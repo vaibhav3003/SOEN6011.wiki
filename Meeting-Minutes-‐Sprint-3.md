@@ -5,7 +5,7 @@ Date: Friday, July 25 2023
 Time: 5:00 PM
 Location: Google Meet Team Name: Team Reds
 
-Attendees:
+**Attendees:**
 Vaibhav Sharma - 40197697 
 Kalinga Swain - 40226333
 Munj Bhavesh Nayak - 40195590 
@@ -49,6 +49,7 @@ Munj Bhavesh Nayak: Coordinated with the Product Owner to address any unresolved
 Vaibhav Sharma: Took charge of preparing and presenting the project to stakeholders.
 Kalinga Swain: Incorporated any new details shared by team members into the task breakdown document.
 Maitry Gajiwala: Evaluated and improved the user stories backlog based on the team's discussion.
+
 Next Meeting:
  
 The final scrum meeting will be held on 3rd August and will be serving as a sprint planning before the final delivery scheduled for 9th August 2023.
