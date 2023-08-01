@@ -1,17 +1,17 @@
 ``Meeting Minutes: Scrum Meeting - Career Service Platform Sprint 3
 
 
-Date: Friday, July 25 2023
-Time: 5:00 PM
-Location: Google Meet Team Name: Team Reds
+* Date: Friday, July 25 2023
+* Time: 5:00 PM
+* Location: Google Meet Team Name: Team Reds
 
 **Attendees:**
-Vaibhav Sharma - 40197697 
-Kalinga Swain - 40226333
-Munj Bhavesh Nayak - 40195590 
-Maitry Gajiwala - 40234167 
-Naoreen Chowdhury - 40217016 
-Khushali Parmar – 40224984
+* Vaibhav Sharma - 40197697 
+* Kalinga Swain - 40226333
+* Munj Bhavesh Nayak - 40195590 
+* Maitry Gajiwala - 40234167 
+* Naoreen Chowdhury - 40217016 
+* Khushali Parmar – 40224984
 
 Agenda:
 
@@ -20,8 +20,8 @@ Agenda:
 •	Open issues or plan for the next Sprint
 •	Any other business
 
-Meeting Notes:
-Sprint Progress Update:
+* Meeting Notes:
+* Sprint Progress Update:
 
 
 The Scrum Master opened the meeting by providing a brief overview of the overall progress of the Career Service Platform Sprint 3.
