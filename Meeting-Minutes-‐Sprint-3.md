@@ -1,4 +1,4 @@
-Meeting Minutes: Scrum Meeting - Career Service Platform Sprint 3
+``Meeting Minutes: Scrum Meeting - Career Service Platform Sprint 3
 
 
 Date: Friday, July 25 2023
@@ -36,6 +36,7 @@ README file:
 •	Functionality delivered for users to maintain their profiles and apply for jobs. Individual Task Updates:
 
 Each team member provided a status update on their respective tasks:
+
 Vaibhav Sharma: Created the README file with project description, team members, and project approach.
 Maitry Gajiwala: Compiled the user stories backlog for Sprint 4.
 Kalinga Swain: Conducted the task breakdown, assigning responsibilities to team members for the current sprint.
