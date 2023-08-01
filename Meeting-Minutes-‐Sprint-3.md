@@ -38,17 +38,25 @@ README file:
 Each team member provided a status update on their respective tasks:
 
 Vaibhav Sharma: Created the README file with project description, team members, and project approach.
+
 Maitry Gajiwala: Compiled the user stories backlog for Sprint 4.
+
 Kalinga Swain: Conducted the task breakdown, assigning responsibilities to team members for the current sprint.
+
 Munj Bhavesh Nayak: Addressed open issues and ensured clarity on task dependencies.
+
 Naoreen Chowdhury: Collaborated with team members to gather inputs and update the project documentation.
+
 Khushali Parmar: Intorduced testing for the platform and ensured development of 2 test cases
 
 
 Action Items:
 Munj Bhavesh Nayak: Coordinated with the Product Owner to address any unresolved matters and interdependencies for the recent sprint.
+
 Vaibhav Sharma: Took charge of preparing and presenting the project to stakeholders.
+
 Kalinga Swain: Incorporated any new details shared by team members into the task breakdown document.
+
 Maitry Gajiwala: Evaluated and improved the user stories backlog based on the team's discussion.
 
 Next Meeting:
