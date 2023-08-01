@@ -4,12 +4,12 @@ Time: 5:00 pm
 Duration: 2 hours
 
 Attendees:
-Vaibhav Sharma - 40197697 
-Kalinga Swain - 40226333 
-Munj Bhavesh Nayak - 40195590 
-Maitry Gajiwala - 40234167 
-Naoreen Chowdhury - 40217016 
-Khushali Parmar – 40224984 
+* Vaibhav Sharma - 40197697 
+* Kalinga Swain - 40226333 
+* Munj Bhavesh Nayak - 40195590 
+* Maitry Gajiwala - 40234167 
+* Naoreen Chowdhury - 40217016 
+* Khushali Parmar – 40224984 
 
 Objective: The objective of this Scrum meeting is to review the progress of Sprint 3 and discuss the implementation of the proposed additional features: Profile Edit and Resume Upload. The team will provide updates on the tasks completed, discuss any impediments, and collaborate on solutions to ensure a successful sprint completion.
 
